@@ -30,7 +30,7 @@ RANDOM_VAL_SIZE = 0.10                # dari total data
 
 # --- Kandidat parameter ---
 GNB_VAR_SMOOTHING = [1e-9, 1e-8, 1e-7]
-KNN_K = [3, 5, 7, 9, 11]
+KNN_K = [3, 5, 7, 9, 11, 15, 21]
 KNN_METRICS = ["euclidean", "manhattan"]
 
 CLASS_NAMES = {
