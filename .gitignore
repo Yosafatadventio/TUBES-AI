@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Proyek ini
+data/raw/*
+!data/raw/.gitkeep
+data/synthetic/
+data/processed/*.csv
+!data/processed/.gitkeep
+CLAUDE.md
