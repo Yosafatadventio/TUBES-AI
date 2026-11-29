@@ -225,6 +225,4 @@ __marimo__/
 data/raw/*
 !data/raw/.gitkeep
 data/synthetic/
-data/processed/*.csv
-!data/processed/.gitkeep
 CLAUDE.md
